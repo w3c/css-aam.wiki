@@ -77,6 +77,7 @@ Jamie and Zoë chatted with [Mia](https://www.miriamsuzanne.com/) to get a bette
 - Start small but work towards comprehensive list
 - Test process eg. CSS custom highlights
 - Prioritise new features or potentially contentious/poorly understood features
+- Integrate with WPT; it would be fantastic to add tests for the properties and mappings listed in CSS-AAM to WPT
 
 ## Contentious properties
 
