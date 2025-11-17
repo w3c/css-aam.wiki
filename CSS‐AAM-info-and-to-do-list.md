@@ -55,10 +55,10 @@ Jamie and Zoë chatted with [Mia](https://www.miriamsuzanne.com/) to get a bette
 
 ## Zoë’s to do
 - [ ] Contact Accessibility APIs maintainers
-    - [x] James
-    - [ ] Joanie
-    - [ ] ??
-    - [ ] ??
+    - [x] AX / James Craig
+    - [ ] ATK / Joanie Diggs
+    - [x] IA2 / Jamie Teh
+    - [ ] UIA / Benjamin Beaudry
 - [ ] look through core-aam
 - [ ] read intro’s about APIs
 - [ ] read through WPT PR
