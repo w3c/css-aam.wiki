@@ -19,6 +19,7 @@ The purpose of the CSS-AAM is to document how CSS properties map to the various 
 - [ ] Socialise with the CSS WG in some way
 - [ ] Look at AccName?
 - [x] Make new wiki page on CSS-AAM repository
+- [ ] Elaborate on purpose of this document; documentation, process, central place for discussion
 
 ## Discuss with Daniel
 
