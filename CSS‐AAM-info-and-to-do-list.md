@@ -47,7 +47,7 @@ Jamie and Zoë chatted with [Mia](https://www.miriamsuzanne.com/) to get a bette
         - changing `display` on a `ul` changes how it’s exposed in Safari, but not others
 - [x] What’s a good way to distinguish the CSS specs/levels?
     - should be some prose at the top
-    - changelof at the bottom
+    - changelog at the bottom
 - [x] Is there an overview of CSS specs?
 - [x] Mia will send a list
     - Sebastian Zartner works on that
