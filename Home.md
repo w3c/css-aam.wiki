@@ -1,1 +1,1 @@
-Welcome to the css-aam wiki!
+Welcome to the css-aam wiki! Join the discussion in the [#CSS-AAM channel on the W3C Slack](https://w3ccommunity.slack.com/archives/C0BAU8NJRGD).
